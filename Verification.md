@@ -1,0 +1,26 @@
+- [x] Categories
+  - [x] all categories contain all available achievements
+- [ ] Maps
+  - [ ] all category achievements are in at least one map (world bosses?)
+- [ ] Encounters
+  - [ ] map achievements are into their proper encounters (lone achievements possible)
+  - [ ] check for false positives
+  - [ ] Exceptions (1st pass only (left-overs and false positives pending))
+    - [x] Warlords of Draenor
+      - [x] raids
+      - [x] dungeons
+    - [x] Mists of Pandaria
+      - [x] raids
+      - [x] dungeons
+    - [x] Cataclysm
+      - [x] raids
+      - [x] dungeons
+    - [x] Wrath of the Lich King
+      - [x] ~~raids~~
+      - [x] dungeons
+    - [x] Burning Crusade
+      - [x] ~~raids~~
+      - [x] dungeons
+    - [x] Classic
+      - [x] ~~raids~~
+      - [x] dungeons
