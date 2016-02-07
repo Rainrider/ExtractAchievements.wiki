@@ -11,9 +11,15 @@
       - [x] dungeons
     - [x] Mists of Pandaria
       - [x] raids
+        - "The Spirit Kings" are mentioned as "The Four Kings"; criteria is one of the encounter bosses
+        - "The Celestials" are four different encounters in EJ; criteria names differ from encounter names 
       - [x] dungeons
     - [x] Cataclysm
       - [x] raids
+        - Baradin Hold achievements are in the PvP category
+        - "Theralion and Valiona" are in the reverse order in corresponding achievements
+        - "Baleroc, the Gatekeeper" is mentioned as "Baleroc"
+        - "Majordomo Staghelm" is mentioned as "Majordomo Fandral Staghelm"
       - [x] dungeons
     - [x] Wrath of the Lich King
       - [x] ~~raids~~
