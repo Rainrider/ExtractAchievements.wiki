@@ -2,6 +2,12 @@
   - [x] all categories contain all available achievements
 - [ ] Maps
   - [ ] all category achievements are in at least one map (world bosses?)
+    - [x] Warlord of Draenor
+      - [x] raids (except for world bosses: 4 bosses in 3 zones - gorgong, spires of arak, tanaan jungle)
+      - [x] dungeons
+    - [ ] Mists of Pandaria
+      - [ ] raids (except for world bosses: )
+      - [ ] dungeons
 - [ ] Encounters
   - [ ] map achievements are into their proper encounters (lone achievements possible)
   - [ ] check for false positives
